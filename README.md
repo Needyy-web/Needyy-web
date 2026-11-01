@@ -4,6 +4,9 @@
 
 Frontend developer focused on building responsive web applications with an emphasis on usability, maintainability, and interface quality.
 
+Open to remote part-time work and freelance projects.
+Contact: Telegram @needy_yy
+
 ## Technical Skills
 
 - **Languages:** JavaScript, TypeScript, HTML, CSS
