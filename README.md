@@ -9,7 +9,7 @@ Contact: Telegram [@needy_yy](https://t.me/needy_yy)
 
 ## Technical Skills
 
-- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS
 - **Backend:** Python, FastAPI, REST APIs, SQLAlchemy Core
 - **Databases:** PostgreSQL, SQL
 - **Tools:** Git, GitHub, Vite, npm, pnpm
@@ -34,9 +34,6 @@ A full-stack invoice management dashboard with customer management, revenue stat
 
 An electronics store concept with a product catalog, search and filtering, hardware setups, shopping cart, and order checkout.
 
-**Stack:** React, TypeScript, Vite, Tailwind CSS, Node.js
+**Stack:** React, TypeScript, Vite, Tailwind CSS
 
-### [Celeste Environment](https://github.com/Needyy-web/Celeste-Environment)
-
-A personal Windows desktop customization project exploring shell design, visual consistency, window interactions, and system integration.
 
